@@ -35,6 +35,8 @@ Move class specs
 Buffs 
 - Boldended. Fighter feels braver boosting phys atk, def, stamina 
 - Enlightend. Fighter feels smarter boosting magic atk
+- Regenaration. Fighter regains health every turn 
+- Strengthend. Fighter deals more phys atk and lowers stamina cost 
 - 
 
 Debuffs
