@@ -25,8 +25,8 @@ class Fighter():
         # Currently not sure if I want status effects to be objects or not 
         # Moves will be there objects usable by Fighter objects 
         
-    def use_move(self):
-        pass
+    def use_move(self, move, target):
+        pass 
 
     def print_stats(self):
         print(f"This heroes name is {self.name}. They are apart of the clan: {self.clan}")

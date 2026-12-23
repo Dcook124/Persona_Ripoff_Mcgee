@@ -1,5 +1,6 @@
 from player import Player
 from enemy import Enemy
+from move import Move
 
 def main() -> None: 
 
@@ -37,15 +38,24 @@ def main() -> None:
         elif usr_choice == 4:
             
             print("Current state is for testing purposes. Code manually creates a player and enemy for testing purposes")
-            test_player_fighter = Player("Swordfighter", "Eren Jeager", "Scouts", 100, 50, 20, 0, 150, 0, 10, [None])
-            test_enemy = Enemy("Titan", "Reiner Braun", "Marleyean Warriors", 500, 500, 300, 0, 250, 0, 10, [None])
+            test_player_fighter = Player("Swordfighter", "Eren Jeager", "Scouts", 100, 50, 20, 0, 150, 0, 10, [])
+            test_enemy = Enemy("Titan", "Reiner Braun", "Marleyean Warriors", 500, 500, 300, 0, 250, 0, 10, [])
 
             print("")
             print("Begin fight!")
             print("Testing fighter statistics printing")
             test_player_fighter.print_stats()
             test_enemy.print_stats()
+
+            # Creating basic moves to test using moves
+            Jab = Move("Jab", "The fighter throws a solid punch at their enemy", "Physical", 50, 0, 0, 0, 0, 0, 0, 10, 0, [None], [None])
             
+            test_player_fighter.moves.append(Jab)
+            print(test_player_fighter.moves[0])
+
+            test_enemy.moves.append(Jab)
+            print(test_enemy.moves[0])
+
             # Fight loop 
             while True:
                 break
