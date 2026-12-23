@@ -3,7 +3,6 @@ buffs = {
     "Enlightend" : None,
     "Regenaration" : None, 
     "Strengthend" : None,
-    ""
 }
 
 debuffs = {

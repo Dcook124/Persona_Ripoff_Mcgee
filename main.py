@@ -1,3 +1,6 @@
+from player import Player
+from enemy import Enemy
+
 def main() -> None: 
 
     print("Welcome to Persona rip off mcgee!")
@@ -13,6 +16,8 @@ def main() -> None:
     while True:
 
         usr_choice = input("Please choose an option: ")
+
+        # User input handling
 
         try:
             usr_choice = int(usr_choice)
@@ -30,7 +35,20 @@ def main() -> None:
             print("3 working")
 
         elif usr_choice == 4:
-            print("4 working")
+            
+            print("Current state is for testing purposes. Code manually creates a player and enemy for testing purposes")
+            test_player_fighter = Player("Swordfighter", "Eren Jeager", "Scouts", 100, 50, 20, 0, 150, 0, 10, [None])
+            test_enemy = Enemy("Titan", "Reiner Braun", "Marleyean Warriors", 500, 500, 300, 0, 250, 0, 10, [None])
+
+            print("")
+            print("Begin fight!")
+            print("Testing fighter statistics printing")
+            test_player_fighter.print_stats()
+            test_enemy.print_stats()
+            
+            # Fight loop 
+            while True:
+                break
 
         elif usr_choice == 5:
             print("5: working")
@@ -49,7 +67,7 @@ def main() -> None:
             print("Goodbye nerd!")
             break
         
-        elif err == True:
+        elif err == True: # Prevents reprinting of options menu when invalid input is accepted 
             print("")
         else: 
             print("Invalid input")
