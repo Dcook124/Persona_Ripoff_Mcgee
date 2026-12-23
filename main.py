@@ -49,16 +49,27 @@ def main() -> None:
 
             # Creating basic moves to test using moves
             Jab = Move("Jab", "The fighter throws a solid punch at their enemy", "Physical", 50, 0, 0, 0, 0, 0, 0, 10, 0, [None], [None])
-            
+            Fireball = Move("Fireball", "The fighter casts a fireball at their enemy", "Magical", 20, 0, 0, 0, 0, 0, 0, 0, 5, [], [])
+            Empower = Move("Empower", "The fighter empowers themselves strengthening their physical attack, defense, and fitness", "Buff", 0, 10, 10, 0, 0, 0, 5, 0, 10, [], [])
+            Wither = Move("Wither", "The fighter casts withering on their opponent draining health and decreasing defense", "Debuff", 10, 5, 0, 0, 0, 0, 0, 0, 0, [], [])
+
             test_player_fighter.moves.append(Jab)
-            print(test_player_fighter.moves[0])
+            test_player_fighter.moves.append(Fireball)
+            test_player_fighter.moves.append(Empower)
+            test_player_fighter.moves.append(Wither)
+            print(test_player_fighter.moves)
 
             test_enemy.moves.append(Jab)
-            print(test_enemy.moves[0])
-
+            test_enemy.moves.append(Fireball)
+            test_enemy.moves.append(Empower)
+            test_enemy.moves.append(Wither)
+            print(test_enemy.moves)
+            
+            """
             print("Testing physical attacks")
 
             test_player_fighter.use_physical_move(test_player_fighter.moves[0], test_enemy)
+            """
             # Fight loop 
             while True:
                 break

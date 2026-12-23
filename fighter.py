@@ -44,8 +44,15 @@ class Fighter():
         """
         Instance method for using magical moves
         """
-        pass
+        if self.mana > move.mana_cost:
 
+            self.mana -= move.mana_cost
+            target.health -= ((move.damage * self.magic_atk) - target.defense)
+
+        print(f"{self.name} attacks {target.name} for {move.damage} damage")
+        print(f"{target.name} loses {move.damage} health")
+        print(f"{target.name}'s health is now {target.health}")
+        
     def use_buff_move(self, move, target):
         """
         Instance method for using moves that buff the target

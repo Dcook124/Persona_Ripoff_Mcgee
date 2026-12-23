@@ -28,5 +28,9 @@ class Move():
         # Move status effects 
         self.buff_fx: list[str]  = buff_fx # Buffs the move applies or takes away 
         self.debuff_fx: list[str] = debuff_fx # Debuffs the move applies or takes away 
+
     def __str__(self):
-        return f"{self.name}"
+        return self.name
+
+    def __repr__(self):
+        return self.name
