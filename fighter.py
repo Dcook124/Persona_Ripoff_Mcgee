@@ -25,10 +25,46 @@ class Fighter():
         # Currently not sure if I want status effects to be objects or not 
         # Moves will be there objects usable by Fighter objects 
         
+    def use_physical_move(self, move, target):
+        """
+        Instance method for using physical moves
+        """
+
+        if self.stamina > move.stamina_cost: 
+
+            self.stamina -= (move.stamina_cost - self.fitness) 
+            target.health -= ((move.damage * self.phys_atk) - target.defense)
+
+        print(f"{self.name} attacks {target.name} for {move.damage} damage")
+        print(f"{target.name} loses {move.damage} health")
+        print(f"{target.name}'s health is now {target.health}")
+
+
+    def use_magical_move(self, move, target):
+        """
+        Instance method for using magical moves
+        """
+        pass
+
+    def use_buff_move(self, move, target):
+        """
+        Instance method for using moves that buff the target
+        """
+        pass
+
+    def use_debuff_move(self, move, target):
+        """
+        Instance method for using moves that debuff the target 
+        """
+        pass
     def use_move(self, move, target):
+        """
+        Catch-all instance method for using moves that don't fall into the other categories. Not sure if this is neccessary right now 
+        """
         pass 
 
     def print_stats(self):
+
         print(f"This heroes name is {self.name}. They are apart of the clan: {self.clan}")
         print(f"{self.name}'s Statistics: ")
         print(f"Health: {self.health}")

@@ -56,6 +56,9 @@ def main() -> None:
             test_enemy.moves.append(Jab)
             print(test_enemy.moves[0])
 
+            print("Testing physical attacks")
+
+            test_player_fighter.use_physical_move(test_player_fighter.moves[0], test_enemy)
             # Fight loop 
             while True:
                 break
