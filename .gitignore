@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Other stuff 
+test_txt.txt
+temp.py

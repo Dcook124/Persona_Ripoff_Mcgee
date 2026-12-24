@@ -1,6 +1,7 @@
 from player import Player
 from enemy import Enemy
 from move import Move
+from files import write_to_file
 
 def main() -> None: 
 
@@ -18,16 +19,14 @@ def main() -> None:
 
         usr_choice = input("Please choose an option (Main menu): ")
 
-        # User input handling
-
         try:
             usr_choice = int(usr_choice)
         except ValueError:
-            print("Please input a number from the listed options")
+            print("Please choose a valid input")
             err = True
 
         if usr_choice == 1:
-            print("main menu 1 working")
+            write_to_file()
 
         elif usr_choice == 2:
             print("main menu 2 working")
@@ -53,7 +52,7 @@ def main() -> None:
             while True:
 
                 if sub_menu_choice == 1:
-                    print("Submenu 1 working") 
+                    print("Submenu 1 working")
                 elif sub_menu_choice == 2:
                     print("Submenu 2 working")
                 elif sub_menu_choice == 3:
@@ -65,7 +64,7 @@ def main() -> None:
                 elif sub_menu_choice == 6:
                     print("Returning to main menu")
                     break
-                elif sub_menu_err:
+                elif sub_menu_err == True:
                     print(" ")
                 else: 
                     print("Please choose a valid option")

@@ -1,0 +1,28 @@
+{
+    "Eren Jeager": {
+        "fighter_class": "Swordfighter",
+        "name": "Eren Jeager",
+        "clan": "Scouts",
+        "health": 100,
+        "defense": 15,
+        "phys_atk": 20,
+        "magic_atk": 0,
+        "stamina": 150,
+        "mana": 0,
+        "fitness": 10,
+        "moves": []
+    },
+    "Reiner Braun": {
+        "fighter_class": "Titan",
+        "name": "Reiner Braun",
+        "clan": "Marleyean Warriors",
+        "health": 100,
+        "defense": 15,
+        "phys_atk": 20,
+        "magic_atk": 0,
+        "stamina": 150,
+        "mana": 0,
+        "fitness": 10,
+        "moves": []
+    }
+}

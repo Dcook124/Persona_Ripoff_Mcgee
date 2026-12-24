@@ -14,8 +14,8 @@ class Fighter():
         self.phys_atk: int = phys_atk # The fighters physical attack stat. This impacts damage done by physical moves 
         self.magic_atk: int = magic_atk # The fighters magical attack stat. This impacts damage done by magic moves 
         self.stamina: int = stamina # Fighters current stamina. Fighters need stamina to perform physical moves. No stamina = No physical moves 
-        self.fitness: int = fitness # Fighters fitness stat. This impacts how much stamina a fighter needs to perform physical moves. Worse fitness = more stamina cost. 
-        self.mana: int = mana # Fighters current mana value. Fighters need mana to perform magic attack. 
+        self.mana: int = mana # Fighters fitness stat. This impacts how much stamina a fighter needs to perform physical moves. Worse fitness = more stamina cost. 
+        self.fitness: int = fitness # Fighters current mana value. Fighters need mana to perform magic attack. 
         # Magic doesn't currently have an equivalent of fitness and for now I think it will stay that way as I want magic to be somewhat different from physical attack
         
         # Fighter status effects and moves 
